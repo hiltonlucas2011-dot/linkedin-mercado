@@ -4,3 +4,4 @@
 |---|---|---|---|
 | 27/11/2026 | Loja física na Black Friday: 46% pretendiam ir à loja (CNDL/SPC) | CNDL/SPC Brasil, 10/11/2026 | Publicado na hora, a pedido do Hilton (Buffer 6b09a25034d224b14a959505) |
 | 04/12/2026 | Confiança do comércio cai 8,2 pontos em novembro e vai a 74,9 (FGV IBRE) | FGV IBRE, Sondagem do Comércio, 27/11/2026 | Agendado para 04/12 11:30 (Buffer 6b12aeb91aff23c60e6fc15e) |
+| 11/12/2026 | Endividamento sobe a 81,8% em novembro, inadimplência cai a 29,2% (CNC/Peic) | CNC, Peic, 09/12/2026 | Agendado para 11/12 11:30 (Buffer 6b1be912536eec105bc8be5b) |
